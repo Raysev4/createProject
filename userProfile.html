@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sergio">
+    <meta name="descirption" content="User profile exercixe for HTML course">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <title>CreateProject</title>
+    <link rel="stylesheet" href="css/userProfile.css">
+    
+    
+    <script src="js/createProject.js"></script>
+</head>
+<body>
+    
+    <header>
+        <h1>User Profile</h1>
+        <p>Manage your details, review your activity and explore your interests</p>
+    </header>
+
+    <nav id="navbar">
+        <a href="#register">Register</a>
+        <a href="#activity">Recent Activities</a>
+        <a href="#interests">Interests</a>
+        <a href="#links">Links</a>
+    </nav>
+
+    <main>
+
+        <!-- INTERACTIVE MAP SECTION -->
+        <section id="map">
+            <h2>Interactive Map</h2>
+            <img src="img/map.png" 
+            alt="Map with four areas: Register, Activity, Interests and Links"
+            width=""
+            height=""
+            usemap="#profile-map">
+
+            <map name="profile-map" id="profile-map">
+            </map>
+            
+        </section>
+
+        <!-- REGISTER FORM -->
+        <section id="register">
+            <h2>User Registration</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" name="fullname"  placeholder="Your first and last name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="email" placeholder="main@example.com" required>
+                </div>
+                <br>  
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" minlength="8" placeholder="At least 8 characters" required>
+                </div>
+                <br>
+                <div>
+                    <label for="birthdate">Birthdate</label>
+                    <input type="date" id="birthdate" name="birthdate" required>
+                </div>
+                <br>
+                <div>
+                    <input type="submit" name="" id="">
+                    <input type="reset">
+                </div>
+            </form>
+        </section>
+
+        <!-- RECENT ACTIVITIES -->
+        <section id="activity">
+            <h2>Recent Activities</h2>
+            <table>
+                <tr>
+                    <td>DATE</td>
+                    <td>ACTIVITY</td>
+                    <td>STATE</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+         </section>
+
+        <!-- INTERESTS -->
+        <section id="interests">
+        <h2>Interests</h2>
+        <ul class="interests">
+            <li>Web programming</li>
+            <li>Databases</li>
+            <li>Bioinformatics</li>
+            <li>Reading</li>
+            <li>Role-playing games</li>
+            <li>Hiking</li>
+      </ul>
+         </section>
+
+        <!-- LINKS -->
+        <section id="links">
+        <h2>Links</h2>
+            <ul class="links">
+                <a href="#navbar">Internal link: Go to navbar</a>
+                <br>
+                <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noonponer nonreferrer">External link: Don´t give up</a>
+            </ul>
+         </section>
+
+    </main>
+    
+</body>
+</html>

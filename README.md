@@ -20,7 +20,7 @@ The course is followed step by step through these units:
 2. **CSS fundamentals:** selectors, properties and how to link styles to a page.
 3. **Document structure with HTML:** semantic structure of the page (header, main, sections, footer, lists, links, etc.). *There is an exercise file based on creating a **user profile**.*
 4. **Multimedia presentation using HTML:** adding images and other multimedia content. *There is an exercise file based on creating a **website to showcase works of art**.*
-5. **Web page styling using CSS:** layout, colors, typography and overall design.
+5. **Web page styling using CSS:** layout, colors, typography and overall design. *There is an exercise file based on creating a **blog for the art website**.*
 6. **Accessibility and testing:** making the pages accessible and validating and testing the final result.
 
 ## Objective

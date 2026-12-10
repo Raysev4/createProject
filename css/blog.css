@@ -1,0 +1,251 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;            /* unit: rem */
+  line-height: 1.6;
+  background-color: #f5f2ec;
+  color: #222;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* ---------- Header (position: sticky) ---------- */
+.site-header {
+  position: sticky;           /* position */
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 40px;         /* unit: px */
+  background-color: #1c1c1c;
+  border-bottom: 4px solid #d4af37;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 2rem;
+  font-variant: small-caps;   /* font variant */
+  letter-spacing: 6px;        /* text formatting */
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.main-nav a {
+  margin-left: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.95rem;
+  color: #fff;
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  border-bottom-color: #d4af37;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 60px 20px;
+  background-color: #2b2b3d;
+  border-bottom: 6px double #d4af37;
+}
+
+.hero-title {
+  margin: 0 0 8px;
+  font-size: 2.5em;           /* unit: em */
+  font-variant: small-caps;
+  letter-spacing: 3px;
+  text-align: center;
+  text-decoration: underline;
+  text-decoration-color: #d4af37;
+  color: #fff;
+}
+
+.hero-text {
+  max-width: 60%;             /* unit: % */
+  margin: 0 auto 24px;
+  font-size: 1.2em;
+  font-style: italic;
+  color: #ddd;
+}
+
+/* ---------- Button + hover pseudo-class ---------- */
+.btn-main {
+  background-color: #d4af37;
+  color: #1c1c1c;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: 2px solid #d4af37;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.btn-main:hover {             /* hover effect */
+  background-color: #1c1c1c;
+  color: #d4af37;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.section-title {
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  color: #1c1c1c;
+}
+
+/* ---------- Post cards (position: relative + absolute badge) ---------- */
+.post-card {
+  position: relative;         /* position */
+  margin-bottom: 24px;
+  overflow: hidden;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.badge {
+  position: absolute;         /* position */
+  top: 12px;
+  right: 12px;
+  padding: 4px 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  background-color: #c0392b;
+  color: #fff;
+  border-radius: 20px;
+}
+
+.post-body {
+  padding: 20px;
+}
+
+/* Different backgrounds and borders for each div */
+.post-body--sand {
+  background-color: #f7eed9;
+  border-top: 5px solid #d4af37;
+}
+
+.post-body--sky {
+  background-color: #e3f0fa;
+  border-top: 5px dashed #3b82f6;
+}
+
+.post-body--rose {
+  background-color: #fbe6ea;
+  border-top: 5px dotted #c0392b;
+}
+
+.post-title {
+  margin: 0 0 6px;
+  font-size: 1.3rem;
+  font-variant: small-caps;
+  color: #1c1c1c;
+}
+
+.post-meta {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #666;
+}
+
+.post-text {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  text-align: justify;
+}
+
+/* ---------- Quote box ---------- */
+.quote-box {
+  margin: 40px auto 0;
+  width: 70%;                 /* unit: % */
+  padding: 24px;
+  text-align: center;
+  background-color: #1c1c1c;
+  border: 4px ridge #d4af37;
+  border-radius: 12px;
+}
+
+.quote-title {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #d4af37;
+}
+
+.quote-text {
+  margin: 0;
+  font-size: 1.4rem;
+  font-style: italic;
+  color: #fff;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 20px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  background-color: #1c1c1c;
+  color: #bbb;
+  border-top: 4px solid #d4af37;
+}
+
+/* ---------- Media query: breakpoint at 600px ---------- */
+@media screen and (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 16px 20px;
+  }
+
+  .main-nav a {
+    display: inline-block;
+    margin: 6px 10px;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .quote-box {
+    width: 100%;
+  }
+
+  img {
+    height: 180px;
+  }
+}
